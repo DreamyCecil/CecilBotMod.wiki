@@ -3,6 +3,8 @@ This document contains commands that can be entered in console to execute specif
 ## Key shortcuts in-game
 
 - `=` - quickly add one bot
+- `O` - add one bot to the "Red" team
+- `P` - add one bot to the "Blue" team
 - `Num .` - change NavMesh connection type (from `0` to `3`)
 - `Num 1` - select closest NavMesh point to the crosshair (or target it if connection type is not `0`)
 - `Num +` - add a new NavMesh point
