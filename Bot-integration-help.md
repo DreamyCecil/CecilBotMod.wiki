@@ -67,7 +67,7 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
 ```
 - Replace `apenViewers[ctViewers++] = apenNonlocals[iPlayer];` with `apenViewers[ctViewers++] = cenPlayerEntities.Pointer(iPlayer);` within the next `for` block.
   
-Resulting block of code:
+**Resulting block of code:**
 ```cpp
   CDynamicContainer<CPlayer> cenPlayerEntities;
 
