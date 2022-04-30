@@ -8,7 +8,7 @@ This document contains commands that can be entered in console to execute specif
 - `Num +` - add a new NavMesh point
 - `Num -` - delete selected NavMesh point
 - `Num *` - move NavMesh point to the player position
-- `Num /` - snap NavMesh point position to `0.25` grid
+- `Num /` - snap NavMesh point position to `0.5` grid
 - `Pg Up` - increase NavMesh point range by `1`
 - `Pg Dn` - decrease NavMesh point range by `1`
 - `Num Enter` - display information about a NavMesh point
@@ -83,7 +83,7 @@ Change current player weapons and "Give Weapons" property of all CPlayerMarkers:
   3 - one-way backwards connection (connect target point to the current one)
 ```
 
-- `MOD_AddNavMeshPoint(offset)` - create a new NavMesh point at the player position (with vertical offset)
+- `MOD_AddNavMeshPoint(offset, grid size)` - create a new NavMesh point at the player position with vertical offset and snapping its position to some grid size
 - `MOD_DeleteNavMeshPoint()` - delete currently selected NavMesh point
 - `MOD_NavMeshPointInfo()` - display NavMesh point info
 - `MOD_ConnectNavMeshPoint(target ID)` - connect NavMesh point to the target point using its ID.
