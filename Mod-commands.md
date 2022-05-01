@@ -27,7 +27,14 @@ This document contains commands that can be entered in console to execute specif
 - `BOT_strBotEdit` - name of a bot for editing its settings (leave blank for all bots)
 - `BOT_strSpawnName` - quick add bots with this specific name
 - `BOT_strSpawnTeam` - quick add bots in this specific team
-- `BOT_ResetBotConfig()` - reset all bot settings to default values
+- `BOT_ResetBotConfig(difficulty)` - reset all bot settings to some difficulty preset
+```
+  0 - Dummy preset (like Normal, but bots don't shoot and only collect weapons)
+  1 - Easy preset (bots are pretty inaccurate and not very decisive)
+  2 - Normal preset (default settings)
+  3 - Hard preset (bots are really precise)
+  All other values (such as -1 or 5) default to the "Normal" preset.
+```
 
 For specific bot behaviour customization go to `Options -> Advanced options -> Bot Mod Customization` in game (all commands start with `BOT_`)
 
