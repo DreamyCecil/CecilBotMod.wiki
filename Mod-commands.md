@@ -50,9 +50,41 @@ Change weapon type of all CWeaponItems:
   weapon type - WeaponItemType index of CWeaponItem entity
   players - set to 0
 
+WeaponItemType indices:
+ 1 - Colt
+ 2 - Single shotgun
+ 3 - Double shotgun
+ 4 - Tommygun
+ 5 - Minigun
+ 6 - Rocket launcher
+ 7 - Grenade launcher
+ 8 - Sniper
+ 9 - Flamer
+10 - Laser
+11 - Chainsaw
+12 - Cannon
+
+--------------------------------
+
 Change current player weapons and "Give Weapons" property of all CPlayerMarkers:
   weapon mask - binary mask in base 10 (e.g. 148 = 128 + 16 + 4)
   players - set to 1
+
+Weapon bits for the mask:
+   1 - Knife
+   2 - Colt
+   4 - Double Colt
+   8 - Single shotgun
+  16 - Double shotgun
+  32 - Tommygun
+  64 - Minigun
+ 128 - Rocket launcher
+ 256 - Grenade launcher
+ 512 - Chainsaw
+1024 - Flamer
+2048 - Laser
+4096 - Sniper
+8192 - Cannon
 ```
 
 ## Navmesh creation
