@@ -27,7 +27,7 @@ For specific bot behaviour customization go to `Options -> Advanced options -> B
 
 ## Miscellaneous
 
-- `MOD_bEntityIDs` - display IDs of all entities nearby (for `MOD_NavMeshPointEntity()`)
+- `MOD_bEntityIDs` - display IDs of all entities nearby (for [`MOD_NavMeshPointEntity()`](https://github.com/DreamyCecil/CecilBotMod/wiki/Navmesh-manipulation#navmesh-properties))
 - `MOD_bClientSandbox` - let server clients edit world's NavMesh (only for the server)
 - `MOD_bBotThoughts` - display bot's thoughts on screen for debugging purposes (only for the server)
 
