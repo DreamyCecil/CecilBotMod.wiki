@@ -1,4 +1,6 @@
-This document contains commands that can be entered in console to execute specific mod features.
+This document contains commands that can be entered in console for altering gameplay in some way.
+
+To read about commands for creating or editing a navigation mesh, see [this page](https://github.com/DreamyCecil/CecilBotMod/wiki/Navmesh-manipulation).
 
 ## Bot Mod
 
