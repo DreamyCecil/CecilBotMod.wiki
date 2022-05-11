@@ -104,9 +104,9 @@ Weapon bits for the mask:
 - `MOD_iNavMeshConnecting` - currently selected NavMesh connection type:
 ```
   0 - disabled (point selection)
-  1 - one-way connection (connect current point to the target)
-  2 - two-way connection (connect points to each other)
-  3 - one-way backwards connection (connect target point to the current one)
+  1 - one-way connection (connect current point to the target / bot can go from this point to another)
+  2 - two-way connection (connect points to each other / bot can go from this point to another and back)
+  3 - one-way backwards connection (connect target point to the current one / bot can only go from another point to this one)
 ```
 
 - `MOD_AddNavMeshPoint(offset, grid size)` - create a new NavMesh point at the player position with vertical offset and snapping its position to some grid size
