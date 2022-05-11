@@ -1,4 +1,5 @@
 This document contains commands that can be entered in console in order to manipulate level's navigation mesh.
+
 To read about gameplay commands, see [this page](https://github.com/DreamyCecil/CecilBotMod/wiki/Mod-commands).
 
 ## Navmesh creation
