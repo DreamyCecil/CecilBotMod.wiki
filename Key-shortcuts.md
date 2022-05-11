@@ -17,8 +17,10 @@ This document will guide you through available key shortcuts for the bot mod and
 
 ## Custom key shortcuts
 
-In order to add your own key shortcuts to any shell command, you need to create key configs.
-They should be placed in the `Scripts\Hotkeys` folder and the filed are supposed to be named like this: `<key name>_<key state>.ini`
+In order to add your own key shortcuts to any shell command, you need to create key configs. They should be placed in the `Scripts\Hotkeys` folder and the filed are supposed to be named like this: `<key name>_<key state>.ini`
+
+- `<key name>` can be any key name from the table below.
+- `<key state>` can be either "Pressed" or "Released".
 
 Take `Equals_Pressed.ini` file as an example:
 ```
@@ -31,6 +33,9 @@ This config makes it so when you press the "Equals" (`=`) key, a new bot is adde
 If the config was named `Equals_Released.ini`, then the bot would be added only after releasing the said key.
 
 ## Available keys
+
+A table of available keys that can be used in config names and which keys they actually represent.
+
 | In the config name | Actual key |
 | --- | --- |
 | None | No key |
