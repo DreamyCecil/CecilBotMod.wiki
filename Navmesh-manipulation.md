@@ -8,7 +8,7 @@ The following commands affect the navmesh in its entirety.
 - `MOD_GenerateNavMesh(connect)` - simple NavMesh generator for the current world:
 ```
   0 - generate points
-  1 - connect points
+  1 - connect points (very simplistic, not recommended over manual point connections)
 ```
 
 - `MOD_NavMeshSave()` - save current NavMesh into `Cecil/Navmeshes` under the world filename
