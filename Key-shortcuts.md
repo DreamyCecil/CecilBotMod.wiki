@@ -19,7 +19,7 @@ This document will guide you through available key shortcuts for the bot mod and
 
 In order to add your own key shortcuts to any shell command, you need to create key configs. They should be placed in the `Scripts\Hotkeys` folder and the filed are supposed to be named like this: `<key name>_<key state>.ini`
 
-- `<key name>` can be any key name from the table below.
+- `<key name>` can be any key name from the [table below](https://github.com/DreamyCecil/CecilBotMod/wiki/Key-shortcuts#available-keys).
 - `<key state>` can be either "Pressed" or "Released".
 
 Take `Equals_Pressed.ini` file as an example:
