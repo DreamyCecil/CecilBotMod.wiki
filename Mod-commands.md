@@ -1,20 +1,5 @@
 This document contains commands that can be entered in console to execute specific mod features.
 
-## Key shortcuts in-game
-
-- `=` - quickly add one bot
-- `O` - add one bot to a "Red" team
-- `P` - add one bot to a "Blue" team
-- `Num .` - change NavMesh connection type (from `0` to `3`)
-- `Num 1` - select closest NavMesh point to the crosshair (or target it if connection type is not `0`)
-- `Num +` - add a new NavMesh point
-- `Num -` - delete selected NavMesh point
-- `Num *` - move NavMesh point to the player position
-- `Num /` - snap NavMesh point position to `0.5` grid
-- `Pg Up` - increase NavMesh point range by `1`
-- `Pg Dn` - decrease NavMesh point range by `1`
-- `Num Enter` - display information about a NavMesh point
-
 ## Bot Mod
 
 - `MOD_QuickBot()` - quick bot addition (uses `BOT_strSpawnName` and `BOT_strSpawnTeam`)
