@@ -5,6 +5,7 @@ This document will guide you through available key shortcuts for the bot mod and
 - `=` - quickly add one bot
 - `O` - add one bot to a "Red" team
 - `P` - add one bot to a "Blue" team
+- `.` (period) - make bots follow players in Cooperative mode (switches between "No", "Yes" and "Yes, unless there's an enemy")
 - `Num .` - change NavMesh connection type (from `0` to `3`)
 - `Num 1` - select closest NavMesh point to the crosshair (or target it if connection type is not `0`)
 - `Num +` - add a new NavMesh point
