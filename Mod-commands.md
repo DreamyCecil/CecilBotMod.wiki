@@ -9,6 +9,7 @@ To read about commands for creating or editing a navigation mesh, see [this page
 - `MOD_RemoveBot(name)` - remove bots with a certain name from the game (supports wildcards, e.g. `Play*` will remove `Player 1`, `Playa` etc.)
 - `MOD_RemoveAllBots()` - remove all bots from the game
 - `MOD_BotUpdate()` - update settings for all bots (if `BOT_strBotEdit` isn't blank, only updates bots with that name)
+- `MOD_BotTeleport()` - teleport all bots to the player (if `BOT_strBotEdit` isn't blank, only teleports bots with that name)
 
 ---
 - `BOT_strBotEdit` - name of a bot for editing its settings (leave blank for all bots)
