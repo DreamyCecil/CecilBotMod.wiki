@@ -74,3 +74,5 @@ Weapon bits for the mask:
 4096 - Sniper
 8192 - Cannon
 ```
+
+- `MOD_bCheckEntityNames` - use a slower method for checking entities (by name, rather than internal class) that allows bots to attack enemies (`CEnemyBase`) and collect items (`CItem`) from external entity packs.
