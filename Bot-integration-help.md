@@ -22,6 +22,7 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
   - If it's just `GetMyPlayerIndex()`, it's replaced with `CECIL_PlayerIndex(this)`.
   - If it's `ptr->GetMyPlayerIndex()`, it's replaced with `CECIL_PlayerIndex(ptr)`.
 - All `Player.es` additions that are on top of the vanilla `Player.es` (commented with `// [Cecil]`).
+- Also optional additions that are on top of the vanilla `Common/HUD.cpp` for making bots appear in the player list (also commented with `// [Cecil]`).
 
 ## GameMP
 
