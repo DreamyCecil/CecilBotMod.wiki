@@ -59,8 +59,8 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
 - Add the following block after the `for` loop:
 ```cpp
   // [Cecil] Add bots
-  for (INDEX iBot = 0; iBot < _cenPlayerBots.Count(); iBot++) {
-    CPlayerBot *penBot = _cenPlayerBots.Pointer(iBot);
+  for (INDEX iBot = 0; iBot < _aPlayerBots.Count(); iBot++) {
+    CPlayerBot *penBot = (CPlayerBot *)_aPlayerBots[iBot].pen;
     cenPlayerEntities.Add(penBot);
   }
   // [Cecil] Count non-local players
@@ -82,8 +82,8 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
   }}
 
   // [Cecil] Add bots
-  for (INDEX iBot = 0; iBot < _cenPlayerBots.Count(); iBot++) {
-    CPlayerBot *penBot = _cenPlayerBots.Pointer(iBot);
+  for (INDEX iBot = 0; iBot < _aPlayerBots.Count(); iBot++) {
+    CPlayerBot *penBot = (CPlayerBot *)_aPlayerBots[iBot].pen;
     cenPlayerEntities.Add(penBot);
   }
   // [Cecil] Count non-local players
