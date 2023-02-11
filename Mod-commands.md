@@ -2,7 +2,7 @@ This document contains commands that can be entered in console for altering game
 
 To read about commands for creating or editing a navigation mesh, see [this page](https://github.com/DreamyCecil/CecilBotMod/wiki/Navmesh-manipulation).
 
-## Bot Mod
+# Bot Mod
 
 - `MOD_QuickBot()` - quick bot addition (uses `BOT_strSpawnName` and `BOT_strSpawnTeam`)
 - `MOD_AddBot(name, AMC filename, team)` - bot addition with custom name and player skin (empty strings for random) and also team (empty string for no team)
@@ -26,7 +26,7 @@ To read about commands for creating or editing a navigation mesh, see [this page
 
 For specific bot behaviour customization go to `Options -> Advanced options -> Bot Mod Customization` in game (all commands start with `BOT_`)
 
-## Miscellaneous
+# Miscellaneous
 
 - `MOD_bEntityIDs` - display IDs of all entities nearby (for [`MOD_NavMeshPointEntity()`](https://github.com/DreamyCecil/CecilBotMod/wiki/Navmesh-manipulation#navmesh-properties))
 - `MOD_bClientSandbox` - let server clients edit world's NavMesh (only for the server)
