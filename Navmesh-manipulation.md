@@ -2,7 +2,7 @@ This document contains commands that can be entered in console in order to manip
 
 To read about gameplay commands, see [this page](https://github.com/DreamyCecil/CecilBotMod/wiki/Mod-commands).
 
-## Navmesh creation
+# Navmesh creation
 The following commands affect the navmesh in its entirety.
 
 - `MOD_GenerateNavMesh(connect)` - simple NavMesh generator for the current world:
@@ -15,7 +15,7 @@ The following commands affect the navmesh in its entirety.
 - `MOD_NavMeshLoad()` - load current NavMesh from `Cecil/Navmeshes` under the world filename
 - `MOD_NavMeshClear()` - clear the entire NavMesh
 
-## Navmesh editing
+# Navmesh editing
 The following commands are used for basic editing of the navmesh.
 
 - `MOD_iRenderNavMesh` - display world NavMesh:
@@ -47,7 +47,7 @@ The following commands are used for basic editing of the navmesh.
 - `MOD_ConnectNavMeshPoint(target ID)` - connect NavMesh point to the target point using its ID.
 - `MOD_TeleportNavMeshPoint(offset)` - move NavMesh point to the player position (with vertical offset)
 
-## Navmesh properties
+# Navmesh properties
 The following commands are used for editing various properties of a selected navmesh point.
 
 - `MOD_NavMeshPointPos(x, y, z)` - change NavMesh point position
