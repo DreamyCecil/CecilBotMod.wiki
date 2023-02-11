@@ -8,12 +8,12 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
 - `[Cecil] TODO` - notes to self about features that need to be implemented.
 - `[Cecil] NOTE` - important note about a certain feature. Advised to search for them for extra help with integration.
 
-## All projects
+# All projects
 
 - `Bots` folder should be present at the very root of mod sources (alongside Engine, EntitiesMP etc.).
-- `Bots/_BotMod.h` is included in `StdH.h` in EntitiesMP (at the end) and in `stdafx.h` in GameMP (instead of `EntitiesMP/Player.h`).
+- `Bots/_BotMod.h` is included in `StdH.h` in EntitiesMP (at the end) and in `StdAfx.h` in GameMP (replacing `EntitiesMP/Player.h`).
 
-## EntitiesMP
+# EntitiesMP
 
 - Include `BotModGlobal.es`, `NavMeshGenerator.es` and `PlayerBot.es` entities in your project and copy the custom build step.
 - All instances of `GetMaxPlayers()` and `GetPlayerEntity()` are replaced with `CECIL_GetMaxPlayers()` and `CECIL_GetPlayerEntity()` respectively (except for three places where it's noted not to do so in `Player.es`).
@@ -24,7 +24,7 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
 - All `Player.es` additions that are on top of the vanilla `Player.es` (commented with `// [Cecil]`).
 - Also optional additions that are on top of the vanilla `Common/HUD.cpp` for making bots appear in the player list (also commented with `// [Cecil]`).
 
-## GameMP
+# GameMP
 
 - Initialization function at the end of `CGame::InitInternal()`:
   ```cpp
@@ -34,7 +34,7 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
   ```cpp
   CECIL_EndBotMod();
   ```
-- Bot game start function in `CGame::NewGame()` right after `_pNetwork->StartPeerToPeer_t`:
+- Bot game start function in `CGame::NewGame()` right after the `_pNetwork->StartPeerToPeer_t` call:
   ```cpp
   CECIL_BotGameStart(sp);
   ```
@@ -43,20 +43,23 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
   CECIL_BotGameCleanup();
   ```
 
-### To make bots appear in the observer views, follow these steps (all within `CGame::GameRedrawView()` function):
-- Create a container of player entities like so: `CDynamicContainer<CPlayer> cenPlayerEntities;` before these lines:
+## To make bots appear in the observer views, follow these steps
+
+All of this takes place within the `CGame::GameRedrawView()` function. See how it's implemented in this mod [here](https://github.com/DreamyCecil/CecilBotMod/blob/d5981043ceb29b0097f463ae5ca14bdf28f6a461/Sources/GameMP/Game.cpp#L2204).
+
+1. Create a container of player entities like so: `CDynamicContainer<CPlayer> cenPlayerEntities;` before these lines:
 ```cpp
   // fill in all players that are not local
   INDEX ctNonlocals = 0;
 ```
-- Remove this array after it:
+2. Remove this array after it:
 ```cpp
   CEntity *apenNonlocals[16];
   memset(apenNonlocals, 0, sizeof(apenNonlocals));
 ```
-- Replace `apenNonlocals[ctNonlocals++] = pen;` with `cenPlayerEntities.Add((CPlayer *)pen);` within the `for` loop.
+3. Replace `apenNonlocals[ctNonlocals++] = pen;` with `cenPlayerEntities.Add((CPlayer *)pen);` within the `for` loop.
 
-- Add the following block after the `for` loop:
+4. Add the following block after the `for` loop:
 ```cpp
   // [Cecil] Add bots
   for (INDEX iBot = 0; iBot < _aPlayerBots.Count(); iBot++) {
@@ -66,7 +69,7 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
   // [Cecil] Count non-local players
   ctNonlocals = cenPlayerEntities.Count();
 ```
-- Replace `apenViewers[ctViewers++] = apenNonlocals[iPlayer];` with `apenViewers[ctViewers++] = cenPlayerEntities.Pointer(iPlayer);` within the next `for` block.
+5. Replace `apenViewers[ctViewers++] = apenNonlocals[iPlayer];` with `apenViewers[ctViewers++] = cenPlayerEntities.Pointer(iPlayer);` within the next `for` block.
   
 **Resulting block of code:**
 ```cpp
