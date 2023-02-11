@@ -16,7 +16,8 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
 # EntitiesMP
 
 - Include `BotModGlobal.es`, `NavMeshGenerator.es` and `PlayerBot.es` entities in your project and copy the custom build step.
-- All instances of `GetMaxPlayers()` and `GetPlayerEntity()` are replaced with `CECIL_GetMaxPlayers()` and `CECIL_GetPlayerEntity()` respectively (except for three places where it's noted not to do so in `Player.es`).
+- All instances of `GetMaxPlayers()` and `GetPlayerEntity()` are replaced with `CECIL_GetMaxPlayers()` and `CECIL_GetPlayerEntity()` respectively.
+  - Except for three places where it's noted not to do so in `Player.es`: [1](https://github.com/DreamyCecil/CecilBotMod/blob/d5981043ceb29b0097f463ae5ca14bdf28f6a461/Sources/EntitiesMP/Player.es#L432) [2](https://github.com/DreamyCecil/CecilBotMod/blob/d5981043ceb29b0097f463ae5ca14bdf28f6a461/Sources/EntitiesMP/Player.es#L3504) [3](https://github.com/DreamyCecil/CecilBotMod/blob/d5981043ceb29b0097f463ae5ca14bdf28f6a461/Sources/EntitiesMP/Player.es#L6698).
 - All instances of `IsOfClass(<ptr>, "Player")` and `IsDerivedFromClass(<ptr>, "Player")` are replaced with `IS_PLAYER(<ptr>)`. Can be achieved automatically by replacing `, "Player")` with `)` and then fixing errors where they appear.
 - All instances of `GetMyPlayerIndex()` are replaced with `CECIL_PlayerIndex(<ptr>)`.
   - If it's just `GetMyPlayerIndex()`, it's replaced with `CECIL_PlayerIndex(this)`.
