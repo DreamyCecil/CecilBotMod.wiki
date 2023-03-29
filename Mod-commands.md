@@ -76,3 +76,4 @@ Weapon bits for the mask:
 ```
 
 - `MOD_bCheckEntityNames` - use a slower method for checking entities (by name, rather than internal class) that allows bots to attack enemies (`CEnemyBase`) and collect items (`CItem`) from external entity packs.
+  - **It's not multiplayer synchronized, so if you wish to play with others, every single client should have it in the same state as the server!**
