@@ -1,3 +1,5 @@
+# At this time it is not recommended to integrate code from this project into your mods! One of the major reasons is incompatibility with [Serious Sam Classics Patch](https://github.com/SamClassicPatch) due to its own network functionality that conflicts with the bot mod and may cause undefined behavior!
+
 This document should walk you through simple steps that will help you integrate bots into your own mod.
 
 Keep in mind that if your mod has many drastic changes to gameplay mechanics, don't be afraid of rewriting the bot code to your liking.
