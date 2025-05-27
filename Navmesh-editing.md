@@ -27,6 +27,7 @@ The following commands are used for basic editing of the navmesh.
   4 - display flags
 ```
 
+- `MOD_bOnlyCurrentConnections` - only render point connections of the currently selected point (if `MOD_iRenderNavMesh` is >= 2)
 - `MOD_fNavMeshRenderRange` - NavMesh point rendering range (`0` for infinite)
 - `MOD_iNavMeshPoint` - currently selected NavMesh point by its ID
 - `MOD_NavMeshSelectPoint()` - select closest NavMesh point to the player's crosshair position or target already selected point (if `MOD_iNavMeshConnecting` is not `0`)
