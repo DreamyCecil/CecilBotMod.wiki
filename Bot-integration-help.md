@@ -48,7 +48,7 @@ Keep in mind that if your mod has many drastic changes to gameplay mechanics, do
 
 ## To make bots appear in the observer views, follow these steps
 
-All of this takes place within the `CGame::GameRedrawView()` function. See how it's implemented in this mod [here](https://github.com/DreamyCecil/CecilBotMod/blob/d5981043ceb29b0097f463ae5ca14bdf28f6a461/Sources/GameMP/Game.cpp#L2204).
+All of this takes place within the `CGame::GameRedrawView()` function. See how it's implemented in this mod [here](https://github.com/DreamyCecil/CecilBotMod/blob/8a8009024f914547ecbae7c5e6f3fa28e269d7a8/Sources/GameMP/Game.cpp#L2211-L2242).
 
 1. Create a container of player entities like so: `CDynamicContainer<CPlayer> cenPlayerEntities;` before these lines:
 ```cpp
